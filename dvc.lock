@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  augment:
+    cmd: python file1_augment.py
+    deps:
+    - path: data_raw
+      hash: md5
+      md5: e9082ba5d30ba02ca72e5d97f6d16594.dir
+      size: 5465164
+      nfiles: 14
+    - path: file1_augment.py
+      hash: md5
+      md5: f2dc886689227b49b8d3e2811c2cf6e4
+      size: 3927
+    outs:
+    - path: data_augmented
+      hash: md5
+      md5: 371e776de2f1a5a45ce4b626fa7ff9fb.dir
+      size: 4205605
+      nfiles: 28
+  preprocess:
+    cmd: python file2_YOLO+ttv.py
+    deps:
+    - path: data_augmented
+      hash: md5
+      md5: 371e776de2f1a5a45ce4b626fa7ff9fb.dir
+      size: 4205605
+      nfiles: 28
+    - path: file2_YOLO+ttv.py
+      hash: md5
+      md5: 4beda394c6e79fa2ea0e0c60b1a17896
+      size: 3500
+    outs:
+    - path: dataset
+      hash: md5
+      md5: 9c8602766627133a1e03048c9b8c2b6b.dir
+      size: 4143151
+      nfiles: 28

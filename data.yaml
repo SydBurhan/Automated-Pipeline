@@ -1,0 +1,16 @@
+path: dataset  # root directory that contains train/ val/ test/
+
+train: train
+val: val
+test: test
+
+names:
+  0: logo_damage
+  1: Visibility_hidden_other_items
+  2: backlit_not_functional
+  3: backlit_functional
+  4: sheet_damaged
+  5: paint_fade_off
+  6: compartment
+  7: non_compliant
+  8: compartment_damage

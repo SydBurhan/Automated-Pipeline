@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/71fc738c797c4421bc192e4cb352abdc/artifacts
+deleted_time: 1754546015847
+end_time: 1754545663677
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 71fc738c797c4421bc192e4cb352abdc
+run_name: manual_yolo_log
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754545648443
+status: 4
+tags: []
+user_id: Syed Burhan Ahmad

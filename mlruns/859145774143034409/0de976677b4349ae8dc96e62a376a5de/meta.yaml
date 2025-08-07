@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Syed%20Burhan%20Ahmad/Desktop/Augmenting%20Data/mlruns/859145774143034409/0de976677b4349ae8dc96e62a376a5de/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '859145774143034409'
+lifecycle_stage: active
+run_id: 0de976677b4349ae8dc96e62a376a5de
+run_name: clean-stag-168
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754546575746
+status: 1
+tags: []
+user_id: Syed Burhan Ahmad

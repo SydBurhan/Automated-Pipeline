@@ -1,0 +1,32 @@
+stages:
+  augment:
+    cmd: python file1_augment.py
+    deps:
+    - file1_augment.py
+    - data_raw
+    outs:
+    - data_augmented
+
+  preprocess:
+    cmd: python file2_YOLO+ttv.py
+    deps:
+    - file2_YOLO+ttv.py
+    - data_augmented
+    outs:
+    - dataset
+
+  train:
+    cmd: python file3_model_train.py
+    deps:
+    - file3_model_train.py
+    - dataset
+    outs:
+    - runs    # Assuming YOLOv8 stores model artifacts in this folder
+params:
+- dvclive/params.yaml
+metrics:
+- dvclive/metrics.json
+plots:
+- dvclive/plots/metrics:
+    x: step
+- dvclive/plots/images

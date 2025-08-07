@@ -1,0 +1,6 @@
+outs:
+- md5: 98bd000b918a47fc4808492d2b3c94ea.dir
+  size: 4492914
+  nfiles: 15
+  hash: md5
+  path: images
